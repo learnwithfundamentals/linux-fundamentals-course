@@ -1,0 +1,18 @@
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+
+# Virtual environments and generated language caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/

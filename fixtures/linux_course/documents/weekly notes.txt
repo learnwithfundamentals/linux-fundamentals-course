@@ -1,0 +1,3 @@
+Weekly practice notes
+- Review paths and file names.
+- Inspect output before changing a file.

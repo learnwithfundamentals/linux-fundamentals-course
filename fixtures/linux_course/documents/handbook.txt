@@ -1,0 +1,21 @@
+Linux course workspace handbook
+This fictional handbook is prepared for safe command-line practice.
+Use pwd to check your location before a relative path operation.
+Use ls to inspect names and a long listing to inspect metadata.
+Treat absolute paths as paths that begin at the filesystem root.
+Treat relative paths as paths interpreted from the current directory.
+A hidden filename begins with a dot but is not encrypted.
+A directory can be inspected with find or opened with cd.
+Use cat for a short text file and less for a longer one.
+Use head and tail to inspect the beginning and ending of a file.
+Use grep to search text and find to search for paths.
+Redirect output only after checking the destination filename.
+Use append redirection when existing file content must remain.
+A pipe sends one command's standard output to another command.
+Use chmod to set appropriate access bits on files you own.
+Avoid running unfamiliar commands against system directories.
+A copy can preserve an original while a report is prepared.
+Check an archive listing before extracting its contents.
+Read help text when command options are unfamiliar.
+Small verified steps are easier to debug than one long command.
+All names and data in this learning workspace are fictional.

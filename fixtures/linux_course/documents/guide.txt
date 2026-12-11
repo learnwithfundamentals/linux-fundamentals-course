@@ -1,0 +1,2 @@
+A small guide for shell practice.
+Keep commands scoped to the course workspace.
